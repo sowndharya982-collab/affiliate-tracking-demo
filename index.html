@@ -1,18 +1,250 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N4QJDL28"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Affiliate Tracking Demo</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remote Operations Coordinator | CareerConnect</title>
+
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N4QJDL28"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6fa;
+      color: #172033;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #14213d;
+      color: white;
+      padding: 22px 8%;
+    }
+
+    .brand {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    .notice {
+      background: #fff7dc;
+      padding: 13px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 13px;
+    }
+
+    .job-card {
+      background: white;
+      padding: 38px;
+      border-radius: 14px;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e8efff;
+      color: #2853a5;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .company {
+      color: #65718a;
+      margin-bottom: 22px;
+    }
+
+    .details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 25px 0;
+      color: #526078;
+      font-size: 14px;
+    }
+
+    h2 {
+      font-size: 19px;
+      margin: 25px 0 10px;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .apply-button {
+      background: #2853a5;
+      color: white;
+      padding: 15px 28px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 28px;
+      font-size: 15px;
+    }
+
+    .apply-button:hover {
+      background: #193c80;
+    }
+
+    #demoMessage {
+      margin-top: 15px;
+      color: #16804b;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #798399;
+      font-size: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .job-card {
+        padding: 24px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-    <h1>Affiliate Tracking Demo</h1>
-    <p>End-to-end affiliate tracking and conversion attribution portfolio project.</p>
+
+  <header>
+    <div class="brand">CareerConnect Demo</div>
+  </header>
+
+  <main>
+
+    <div class="notice">
+      Portfolio demonstration only. This is a simulated job listing.
+      No real applications or personal information are collected.
+    </div>
+
+    <section class="job-card">
+
+      <span class="tag">FULLY REMOTE</span>
+
+      <h1>Remote Operations Coordinator</h1>
+
+      <p class="company">
+        Demo Employer | Full-Time | Remote
+      </p>
+
+      <div class="details">
+        <span>Location: Worldwide</span>
+        <span>Experience: 1–3 Years</span>
+        <span>Salary: $45,000–$55,000</span>
+      </div>
+
+      <h2>About the Role</h2>
+
+      <p>
+        We are looking for an organized operations coordinator
+        to support our growing remote team and manage daily
+        operational activities.
+      </p>
+
+      <h2>Responsibilities</h2>
+
+      <ul>
+        <li>Coordinate daily operational activities.</li>
+        <li>Manage internal reporting and documentation.</li>
+        <li>Communicate with customers and internal teams.</li>
+        <li>Monitor operational performance.</li>
+        <li>Support process improvements.</li>
+      </ul>
+
+      <h2>Requirements</h2>
+
+      <ul>
+        <li>Strong analytical and communication skills.</li>
+        <li>Experience with spreadsheets.</li>
+        <li>Ability to work independently.</li>
+        <li>Comfortable working remotely.</li>
+      </ul>
+
+      <button id="applyBtn" class="apply-button" type="button">
+        Apply Now
+      </button>
+
+      <p id="demoMessage" aria-live="polite"></p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    Affiliate Tracking & Conversion Attribution Portfolio Project
+  </footer>
+
+  <script>
+    // Capture affiliate and campaign information from URL parameters.
+
+    const queryParams = new URLSearchParams(window.location.search);
+
+    const campaignContext = {
+      campaign_source: queryParams.get("utm_source") || "not_set",
+      campaign_medium: queryParams.get("utm_medium") || "not_set",
+      campaign_name: queryParams.get("utm_campaign") || "not_set",
+      affiliate_id: queryParams.get("affiliate_id") || "not_set",
+      click_id: queryParams.get("click_id") || "not_set"
+    };
+
+    window.dataLayer = window.dataLayer || [];
+
+    // Send an event whenever Apply Now is clicked.
+
+    document.getElementById("applyBtn").addEventListener("click", function() {
+
+      window.dataLayer.push({
+        event: "apply_click",
+        ...campaignContext,
+        cta_location: "job_listing",
+        page_type: "job_listing"
+      });
+
+      document.getElementById("demoMessage").textContent =
+        "Demo click tracked. No actual application was submitted.";
+
+    });
+  </script>
+
 </body>
 </html>
