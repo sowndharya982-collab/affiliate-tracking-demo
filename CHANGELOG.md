@@ -2,10 +2,10 @@
 
 ## 0.2.0 — Attribution QA enhancements
 
-- Added explicit validity state for required, empty, and duplicated attribution parameters.
+- Added explicit validity state for required and ambiguous attribution parameters.
 - Added local conversion-event JSON serialization, copy, and download actions.
 - Expanded tests for malformed URLs, duplicate keys, empty values, and unknown-value privacy.
-- Added UTM naming, browser testing, sample fixtures, and release documentation.
+- Added UTM naming, browser testing, sample fixture, and release documentation.
 
 ## 0.1.0 — Initial public QA sandbox
 
