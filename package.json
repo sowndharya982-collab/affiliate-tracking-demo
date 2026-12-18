@@ -1,0 +1,14 @@
+{
+  "name": "campaign-attribution-qa-sandbox",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A dependency-free browser sandbox for inspecting UTM attribution and previewing conversion event payloads.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
