@@ -1,37 +1,42 @@
 # Contributing
 
-Thanks for considering a contribution.
+Thank you for considering a contribution.
 
-## Before you start
+## Before opening a pull request
 
 1. Check existing issues and pull requests.
-2. For a substantial change, open an issue describing the problem and proposed approach.
-3. Keep changes focused and explain the user-facing impact.
+2. For a substantial change, open an issue explaining the problem and proposed approach.
+3. Keep pull requests focused and explain their user-facing impact.
+4. Use synthetic campaign values in examples and screenshots.
 
 ## Local development
 
-This project is a static HTML demo. No build step or package installation is currently required.
+Requirements: Node.js 20 or later. The project has no third-party runtime dependencies.
 
-- Open `index.html` in a modern browser.
-- Test both a URL with campaign parameters and a URL without them.
-- Test malformed or empty parameter values.
-- Check the browser console for errors.
+```bash
+npm test
+python -m http.server 8000
+```
 
-## Pull requests
+Open `http://localhost:8000` to test the browser interface.
 
-Please include:
+## Pull request checklist
 
-- A concise problem statement.
-- What changed and why.
-- Manual test steps and observed results.
-- Screenshots for visual changes, where useful.
-
-Avoid adding external analytics, cookies, tracking pixels, or network requests without first discussing the privacy implications in an issue.
+- Explain the problem, change, and expected result.
+- Include automated tests for new parsing behavior.
+- Complete the browser smoke test for UI changes.
+- Check keyboard navigation and visible focus.
+- Explain any privacy impact, including storage, cookies, or network requests.
+- Update documentation when behavior changes.
 
 ## Good first contributions
 
-- Improve keyboard accessibility and visible focus states.
-- Add test cases for campaign parameter parsing.
-- Improve validation messages for malformed query values.
-- Document expected behavior for missing or repeated parameters.
-- Add privacy-focused explanations to the demo.
+- Add tests for a parsing edge case.
+- Improve screen-reader announcements or keyboard behavior.
+- Improve UTM naming guidance.
+- Improve error messages without exposing unknown parameter values.
+- Add accessibility checks to the browser QA process.
+
+## Privacy requirements
+
+Do not introduce analytics requests, cookies, local storage, or data collection without a documented proposal and privacy review. Do not include real customer information or private URLs in issues, tests, or documentation.
