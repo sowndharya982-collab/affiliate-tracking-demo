@@ -1,0 +1,6 @@
+[
+  {"name":"complete-paid-social-campaign","input":"https://shop.example/item?utm_source=instagram&utm_medium=paid_social&utm_campaign=summer_launch","valid":true},
+  {"name":"missing-campaign","input":"?utm_source=instagram&utm_medium=paid_social","valid":false},
+  {"name":"duplicate-source","input":"?utm_source=instagram&utm_source=facebook&utm_medium=paid_social&utm_campaign=summer_launch","valid":false},
+  {"name":"empty-medium","input":"?utm_source=instagram&utm_medium=&utm_campaign=summer_launch","valid":false}
+]

@@ -1,12 +1,15 @@
 # Changelog
 
-All notable project changes are documented here.
+## 0.2.0 — Attribution QA enhancements
+
+- Added explicit validity state for required and ambiguous attribution parameters.
+- Added local conversion-event JSON serialization, copy, and download actions.
+- Expanded tests for malformed URLs, duplicate keys, empty values, and unknown-value privacy.
+- Added UTM naming, browser testing, sample fixture, and release documentation.
 
 ## 0.1.0 — Initial public QA sandbox
 
 - Added browser-based UTM and affiliate parameter inspection.
-- Added checks for missing, empty, and repeated attribution parameters.
-- Added local conversion-event JSON preview.
-- Kept data processing client-side without analytics calls or cookies.
-- Added automated Node.js tests and a GitHub Actions test workflow.
-- Added contribution, security, and issue-reporting guidance.
+- Added local conversion-event preview.
+- Added Node.js tests and GitHub Actions CI.
+- Added contribution and security guidance.
