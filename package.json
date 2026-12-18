@@ -1,9 +1,9 @@
 {
   "name": "campaign-attribution-qa-sandbox",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": false,
   "type": "module",
-  "description": "A dependency-free browser sandbox for inspecting UTM attribution and previewing conversion event payloads.",
+  "description": "A dependency-free browser QA utility for inspecting UTM and affiliate attribution and previewing conversion events locally.",
   "scripts": {
     "test": "node --test"
   },
