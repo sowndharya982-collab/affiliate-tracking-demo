@@ -20,7 +20,7 @@ Campaign reporting becomes difficult to trust when required UTM values are missi
 
 ## Try the demo
 
-Open [the GitHub Pages demo](https://sowndharya982-collab.github.io/affiliate-tracking-demo/) when deployment is enabled, or run it locally.
+Open the [GitHub Pages demo](https://sowndharya982-collab.github.io/affiliate-tracking-demo/) when Pages deployment is enabled, or run it locally. The live demo is published from the repository's configured Pages source.
 
 Example URL:
 
