@@ -1,33 +1,50 @@
-# Affiliate Tracking Demo
+# Campaign Attribution QA Sandbox
 
-A small, browser-based demonstration of affiliate campaign tracking.
+A dependency-free project for marketers and developers to inspect campaign URLs, validate UTM parameters, and preview conversion-event payloads before implementing analytics tracking.
 
-This project is maintained as a learning and portfolio project. It demonstrates how campaign parameters can be captured, validated, and inspected without sending visitor data to a third-party service.
+## Why this exists
 
-## What it demonstrates
+Campaign tracking can become unreliable when required UTM values are missing, parameter names are duplicated, or teams have no quick way to inspect the event payload they intend to send. This sandbox makes those checks visible in one browser page.
 
-- Reading UTM and affiliate query parameters from a URL.
-- Validating and normalizing campaign values.
-- Showing a readable attribution summary.
-- Keeping tracking logic transparent for learning and testing.
+## Features
+
+- Parses `utm_source`, `utm_medium`, `utm_campaign`, `utm_term`, and `utm_content`.
+- Supports optional `affiliate_id` and `click_id`.
+- Flags missing required values, empty parameters, and duplicated attribution keys.
+- Identifies unknown query parameter names without copying their values into the inspection result.
+- Previews a deterministic conversion-event structure with a generated local event ID and timestamp.
+- Includes Node.js tests for parsing and event-payload behavior.
+
+## Privacy and scope
+
+All parsing and payload previews run locally in the browser. The project does not load third-party analytics scripts, set cookies, collect personal information, or send events to a server. The displayed event is a QA preview, not a live conversion.
 
 ## Run locally
 
-This is a static HTML demo. Open `index.html` in a modern browser, or serve the repository with any local static file server.
+Use Node.js 20 or later.
 
-Example test URL:
-
-```
-?utm_source=newsletter&utm_medium=email&utm_campaign=winter_launch&affiliate=partner-01
+```bash
+npm test
 ```
 
-## Current scope
+Open `index.html` in a modern browser, preferably through a local static server so JavaScript modules work consistently.
 
-This demo is not a production attribution platform. It does not perform conversions, set marketing cookies, send data to analytics providers, or guarantee attribution across sessions.
+Try this sample URL:
+
+```
+https://store.example/product?utm_source=instagram&utm_medium=paid_social&utm_campaign=summer_launch&affiliate_id=partner_24&click_id=demo_click_001
+```
+
+## Project structure
+
+- `index.html` — accessible browser interface.
+- `src/attribution.js` — framework-free parsing, validation, and event-payload functions.
+- `src/app.js` — browser UI behavior.
+- `test/attribution.test.js` — automated tests using Node's built-in test runner.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the local development and pull request workflow. Please open an issue before making a substantial change.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions that improve accessibility, parsing edge cases, test coverage, documentation, and privacy are welcome. Open an issue before substantial changes.
 
 ## License
 
