@@ -1,29 +1,29 @@
 # Roadmap
 
-This roadmap describes possible next steps. Items are plans, not completed features.
+This roadmap describes future work. Items are not complete until implemented and verified.
 
-## Near term
+## Completed in 0.2.0
 
-- [ ] Add edge-case tests for encoded values, malformed URLs, and repeated optional parameters.
-- [ ] Add an accessible visual indicator for each validation severity.
-- [ ] Add a downloadable JSON export for a generated event preview.
-- [ ] Document a recommended UTM naming convention with examples.
+- [x] Add downloadable JSON export for a generated event preview.
+- [x] Add edge-case tests for malformed URLs, encoded values, duplicate parameters, and unknown parameter privacy.
+- [x] Document a recommended UTM naming convention.
+- [x] Add browser smoke-testing instructions and release checklist.
 
 ## Next
 
-- [ ] Add optional validation rules for campaign naming conventions.
-- [ ] Add tests for browser-facing behavior.
-- [ ] Improve screen-reader announcements for newly generated results.
-- [ ] Collect feedback through GitHub issues and prioritize changes based on actual user needs.
+- [ ] Add accessible severity summaries for validation results.
+- [ ] Add opt-in campaign naming convention presets.
+- [ ] Add browser-level automated tests.
+- [ ] Gather user feedback and prioritize real issues.
 
 ## Later
 
-- [ ] Evaluate a reusable command-line interface only if there is demonstrated demand.
-- [ ] Consider additional attribution platforms only after documenting privacy and data-handling implications.
+- [ ] Evaluate a CLI only if there is demonstrated demand.
+- [ ] Consider additional attribution systems after a privacy review.
 
-## Project principles
+## Principles
 
-- Keep the core utility dependency-free where practical.
-- Do not transmit entered URLs, campaign values, or event payloads.
-- Prefer small, tested, documented changes.
-- Do not add production analytics integrations without a clear opt-in and privacy review.
+- Process URLs locally by default.
+- Never transmit user-entered campaign data.
+- Keep the core dependency-free where practical.
+- Prefer small, tested, documented contributions.
